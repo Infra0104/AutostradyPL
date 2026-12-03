@@ -1,4 +1,4 @@
-# Lauf 2026-11-06 16:21 UTC – malopolskie
+# Lauf 2026-12-03 03:31 UTC – malopolskie
 
 Amtsblätter in der ELI-Schnittstelle: DU (Dziennik Ustaw), MP (Monitor Polski)
 
